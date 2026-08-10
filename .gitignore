@@ -1,0 +1,13 @@
+# 发布包不入库（本仓库即发布源）
+*.zip
+*.rar
+*.7z
+
+# 系统杂物
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+*.tmp
